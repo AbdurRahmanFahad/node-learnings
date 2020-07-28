@@ -1,0 +1,13 @@
+from pymongo import MongoClient
+
+client = MongoClient("mongodump --host atlas-n9kpkr-shard-0/mflix-shard-00-00.gftkb.mongodb.net:27017,mflix-shard-00-01.gftkb.mongodb.net:27017,mflix-shard-00-02.gftkb.mongodb.net:27017 --ssl --username analytics --password analytics-password --authenticationDatabase admin --db mflix")
+
+print(client.mflix)
+
+
+from pymongo import MongoClient
+
+client = MongoClient('mongodb+srv://analytics:analytics-password@mflix.gftkb.mongodb.net/sample_mflix?retryWrites=true&w=majority')
+print(client.sample_mflix)
+
+10382

@@ -25,6 +25,7 @@
     "express-session": "^1.17.1",
     "mongodb": "^3.5.9",
     "mongoose": "^5.9.26",
+    "nodemailer": "^6.4.11",
     "pug": "^2.0.3",
     "session": "^0.1.0"
   }
